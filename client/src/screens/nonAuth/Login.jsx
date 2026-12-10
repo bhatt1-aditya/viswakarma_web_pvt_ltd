@@ -130,12 +130,7 @@ const Login = () => {
             Secure enterprise access for administrators and personnel. Manage all 108 services, live demos, leads, and operational workflows.
           </motion.p>
 
-          <div className="mt-8 p-4 rounded-2xl bg-white/10 backdrop-blur-md border border-white/10 text-left text-xs space-y-1">
-            <p className="font-bold text-[#FF8A00]">Default System Credentials:</p>
-            <p className="text-gray-200">Email: <span className="font-mono text-white">admin@vishwakarmaweb.com</span></p>
-            <p className="text-gray-200">Phone: <span className="font-mono text-white">9876543210</span></p>
-            <p className="text-gray-200">Password: <span className="font-mono text-white">adminpassword123</span></p>
-          </div>
+          
         </div>
       </div>
 
